@@ -1,0 +1,24 @@
+2024-06-12T10:15:32.1234567Z ##[group]Run pytest tests/ -v
+2024-06-12T10:15:32.1234568Z pytest tests/ -v
+2024-06-12T10:15:32.1234569Z shell: /usr/bin/bash -e {0}
+2024-06-12T10:15:32.1234570Z ##[endgroup]
+2024-06-12T10:15:33.4567890Z ============================= test session starts ==============================
+2024-06-12T10:15:33.4567891Z platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+2024-06-12T10:15:33.4567892Z collected 12 items
+2024-06-12T10:15:34.7890123Z 
+2024-06-12T10:15:34.7890124Z tests/test_auth.py::test_login_success PASSED                            [  8%]
+2024-06-12T10:15:35.0123456Z tests/test_auth.py::test_login_invalid_credentials PASSED                [ 16%]
+2024-06-12T10:15:35.2345678Z tests/test_users.py::test_create_user FAILED                               [ 25%]
+2024-06-12T10:15:35.4567890Z 
+2024-06-12T10:15:35.4567891Z =================================== FAILURES ===================================
+2024-06-12T10:15:35.4567892Z ______________________________ test_create_user _______________________________
+2024-06-12T10:15:35.4567893Z 
+2024-06-12T10:15:35.4567894Z     def test_create_user():
+2024-06-12T10:15:35.4567895Z >       from app.services.user_service import create_user
+2024-06-12T10:15:35.4567896Z E       ModuleNotFoundError: No module named 'app.services.user_service'
+2024-06-12T10:15:35.4567897Z 
+2024-06-12T10:15:35.4567898Z tests/test_users.py:15: ModuleNotFoundError
+2024-06-12T10:15:35.4567899Z =========================== short test summary info ============================
+2024-06-12T10:15:35.4567900Z FAILED tests/test_users.py::test_create_user - ModuleNotFoundError: No module named 'app.services.user_service'
+2024-06-12T10:15:35.4567901Z ========================= 1 failed, 11 passed in 1.23s ==========================
+2024-06-12T10:15:35.6789012Z ##[error]Process completed with exit code 1.
